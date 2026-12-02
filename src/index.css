@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #f8fafc;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.drafting-surface {
+  background-color: #f8fafc;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.math-prose p {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.math-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.math-prose ul,
+.math-prose ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+  line-height: 1.6;
+}
+
+.math-prose ul {
+  list-style-type: disc;
+}
+
+.math-prose ol {
+  list-style-type: decimal;
+}
+
+.math-prose li {
+  margin-bottom: 0.25rem;
+}
+
+.math-prose strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.math-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+}
+
+.math-prose .katex-display {
+  margin: 0.75rem 0;
+  padding: 0.65rem 0.9rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.math-prose .katex {
+  font-size: 1.04em;
+}
+
+.math-prose-compact .katex-display {
+  margin: 0.45rem 0;
+  padding: 0.4rem 0.65rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

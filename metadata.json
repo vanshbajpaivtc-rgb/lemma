@@ -1,0 +1,6 @@
+{
+  "name": "Lemma — Socratic STEM Homework Tutor",
+  "description": "Upload or type calculus, physics, and chemistry problems to work through guided, one-step-at-a-time Socratic hints without spoiling the final answer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
